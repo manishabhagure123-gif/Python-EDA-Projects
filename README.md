@@ -1,4 +1,4 @@
-# Python Exploratory Data Analysis (EDA) Projects - Bank, Car, company, US Crime
+# Python Exploratory Data Analysis (EDA) Projects - Bank, Car, Company, US Crime
 
 ## About This Repository
 
